@@ -1,0 +1,438 @@
+
+/* =================================
+   1. GLOBAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #263445;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+h1, h2, h3, h4 {
+    line-height: 1.3;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+
+/* =================================
+   2. HEADER
+================================= */
+
+header {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    grid-template-areas:
+        "logo title"
+        "logo tagline"
+        "nav nav";
+
+    align-items: center;
+    gap: 8px 20px;
+
+    background-color: #102c50;
+    color: white;
+    padding: 22px 7%;
+}
+
+.mainlogo {
+    grid-area: logo;
+}
+
+.mainlogo img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 50%;
+    padding: 7px;
+}
+
+.collagename {
+    grid-area: title;
+}
+
+.collagename h1 {
+    font-size: clamp(22px, 3vw, 34px);
+    text-transform: uppercase;
+    color: white;
+}
+
+.tagline {
+    grid-area: tagline;
+}
+
+.tagline h5 {
+    color: #f4c95d;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+
+/* =================================
+   3. NAVIGATION BAR
+================================= */
+
+.navbar {
+    grid-area: nav;
+    margin-top: 15px;
+}
+
+.navbar nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 35px;
+    list-style: none;
+    padding: 14px 0 0;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.navbar nav li {
+    list-style: none;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #f4c95d;
+}
+
+
+/* =================================
+   4. MAIN CONTENT
+================================= */
+
+main {
+    width: min(1100px, 90%);
+    margin: 35px auto;
+}
+
+main > section,
+main > aside,
+main > article {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(16,44,80,0.07);
+}
+
+main h2 {
+    color: #102c50;
+    margin-bottom: 18px;
+}
+
+main h3 {
+    color: #174c7e;
+    margin-bottom: 15px;
+}
+
+
+/* =================================
+   5. ABOUT COLLEGE
+================================= */
+
+.aboutus h2 {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.aboutus h4 {
+    color: #c18b18;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.aboutus p {
+    text-align: justify;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =================================
+   6. IMAGE GALLERY
+================================= */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.gallery h3 {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 23px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+}
+
+
+/* =================================
+   7. COURSES
+================================= */
+
+.courses {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.courses h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.courses > div {
+    background-color: #edf4fb;
+    border-left: 5px solid #174c7e;
+    border-radius: 9px;
+    padding: 22px;
+}
+
+.courses h4 {
+    color: #102c50;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.courses li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+
+/* =================================
+   8. ANNOUNCEMENTS
+================================= */
+
+.Announcements {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.Announcements h2 {
+    grid-column: 1 / -1;
+}
+
+.Announcements > div {
+    background-color: #f1f5fa;
+    padding: 20px;
+    border-radius: 9px;
+}
+
+.Announcements h5 {
+    font-size: 17px;
+    color: #174c7e;
+    margin-bottom: 12px;
+}
+
+.Announcements li {
+    margin-bottom: 10px;
+}
+
+
+/* =================================
+   9. IMPORTANT NOTICES
+================================= */
+
+.impnotices {
+    border-left: 6px solid #e5a526;
+}
+
+.impnotices h3 {
+    color: #9a6410;
+}
+
+.impnotices li {
+    margin-bottom: 10px;
+}
+
+
+/* =================================
+   10. COLLEGE NEWS ARTICLE
+================================= */
+
+article {
+    border-left: 6px solid #174c7e;
+}
+
+article h4 {
+    color: #102c50;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+article p {
+    line-height: 1.9;
+}
+
+
+/* =================================
+   11. FOOTER
+================================= */
+
+footer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+
+    background-color: #102c50;
+    color: white;
+    padding: 40px 8%;
+}
+
+footer h2 {
+    color: #f4c95d;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+footer p,
+footer li {
+    font-size: 14px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer li {
+    margin-bottom: 10px;
+}
+
+.bottomfooter {
+    grid-column: 1 / -1;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.25);
+    padding-top: 20px;
+    margin-top: 10px;
+}
+
+.bottomfooter p {
+    margin: 0;
+    font-size: 13px;
+}
+
+
+/* =================================
+   12. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        grid-template-columns: 80px 1fr;
+        padding: 20px 5%;
+    }
+
+    .mainlogo img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .courses,
+    .Announcements {
+        grid-template-columns: 1fr;
+    }
+
+    .courses h2,
+    .Announcements h2 {
+        grid-column: 1;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+    }
+
+    .bottomfooter {
+        grid-column: 1;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    header {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "logo"
+            "title"
+            "tagline"
+            "nav";
+
+        text-align: center;
+    }
+
+    .mainlogo img {
+        margin: auto;
+    }
+
+    .navbar nav ul {
+        gap: 12px 18px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    main > section,
+    main > aside,
+    main > article {
+        padding: 20px;
+    }
+
+    .aboutus p {
+        text-align: left;
+    }
+}
